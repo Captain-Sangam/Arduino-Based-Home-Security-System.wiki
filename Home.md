@@ -23,3 +23,5 @@ This is a project for creating a Home Security System based on Arudino.
     3.4. Test_Sensor_Connections -- Contains the code to check if all sensors are connected properly
     3.5. Write_Phone_Number_To_EEPROM --- Contains the code the write the phone number into the EEPROM
     3.6. Write_Pin_To_EEPROM --- Contains the code the write pin into the EEPROM
+
+Can be done as project for Final year Computer Science (CSE), Electronic & Electrical (EEE) and Electronics & Communication Engineering Students.
